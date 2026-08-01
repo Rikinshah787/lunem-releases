@@ -12,9 +12,9 @@ Talk to Lunem and it teaches, explains, and helps — right on your screen. It d
 
 <br />
 
-<video src="https://www.heylunem.com/demo.mp4" controls muted playsinline width="760"></video>
+[![Hey Lunem demo](demo.gif)](https://www.heylunem.com)
 
-**▶️ [Watch the demo](https://www.heylunem.com)** — if the player above doesn't load, the video is [here](https://www.heylunem.com/demo.mp4).
+**▶️ [Watch the full demo](https://www.heylunem.com)** &nbsp;·&nbsp; [direct video](https://www.heylunem.com/demo.mp4)
 
 </div>
 
